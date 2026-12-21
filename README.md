@@ -51,3 +51,6 @@ The workflow combines external threat intelligence services (VirusTotal, urlscan
 - LLMs can hallucinate data may occasionally fabricate or misinterpret findings
 - Insufficient reference dataset for accurate classification outdated `dataset` records can limit classification accuracy
 - Detection Error: risk of False Negative (flagging safe emails) and  False Positive (missing actual phishing)
+
+## n8n Workflow
+ <img src="n8n workflows.png" width="100%"  style="border-radius: 2px; filter: grayscale(2%); border: 0.5px solid #d1d1d1;" />
